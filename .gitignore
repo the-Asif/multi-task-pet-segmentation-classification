@@ -1,0 +1,28 @@
+# Jupyter Checkpoints & Cache
+.ipynb_checkpoints/
+*.ipynb_checkpoint
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+._*
+
+# Python Environments
+venv/
+.venv/
+env/
+
+# Large Model Checkpoints (>100MB exceed GitHub limit)
+# Note: Use Git LFS if you wish to track these
+*.pth.tar
+*.pth
+*.pt
+checkpoints/
+
+# Exclude heavy raw dataset files (7,390 images + 7,390 trimaps)
+images/
+trimaps/
+*.png
+*.jpg
+*.mat
