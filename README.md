@@ -95,8 +95,8 @@ Evaluated the impact of toggling Data Augmentation (*Random Horizontal Flip p=0.
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/your-username/cse428-pet-segmentation-classification.git
-   cd cse428-pet-segmentation-classification
+   git clone https://github.com/the-Asif/multi-task-pet-segmentation-classification.git
+   cd multi-task-pet-segmentation-classification
    ```
 
 2. **Create a Virtual Environment & Install Dependencies**:
